@@ -1,6 +1,6 @@
 ![Tencent Kona](https://user-images.githubusercontent.com/56812395/68106974-413b0700-ff1e-11e9-9128-ab1ad57283d1.png)
 ## Welcome to the Tencent Kona JDK17 wiki!
-## Tencent Kona JDK11
+## Tencent Kona JDK17
 
 ## English
 ### [Installation Guide](https://github.com/Tencent/TencentKona-17/wiki/Installation-Guide)
